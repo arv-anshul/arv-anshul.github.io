@@ -1,10 +1,6 @@
 ---
-import {
-  type CollectionEntry,
-  getCollection,
-  type InferEntrySchema,
-  render,
-} from "astro:content";
+import type { CollectionEntry, InferEntrySchema } from "astro:content";
+import { getCollection, render } from "astro:content";
 import type { GetStaticPaths } from "astro";
 import FrontmatterCard from "@/components/frontmatter-card.astro";
 import NestedPagesList from "@/components/nested-pages-list.astro";

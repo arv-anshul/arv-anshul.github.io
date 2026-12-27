@@ -1,5 +1,6 @@
 import type { DataEntryMap, InferEntrySchema } from "astro:content";
-import { Renderer, type RenderOptions } from "@takumi-rs/core";
+import type { RenderOptions } from "@takumi-rs/core";
+import { Renderer } from "@takumi-rs/core";
 import { fromJsx } from "@takumi-rs/helpers/jsx";
 import OmSvg from "public/favicon.svg?raw";
 import { html } from "satori-html";

@@ -3,8 +3,8 @@
   "extends": ["ultracite/biome/core", "ultracite/biome/astro"],
   "overrides": [
     {
-      // YAML is formatted by dprint (see .pre-commit-config.yaml).
-      "includes": ["**/*.yaml", "**/*.yml"],
+      // YAML and Markdown are formatted by dprint (see .pre-commit-config.yaml).
+      "includes": ["**/*.yaml", "**/*.yml", "**/*.md", "**/*.mdx"],
       "formatter": {
         "enabled": false
       }

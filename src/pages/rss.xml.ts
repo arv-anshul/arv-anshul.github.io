@@ -1,5 +1,6 @@
 import { getCollection } from "astro:content";
-import rss, { type RSSOptions } from "@astrojs/rss";
+import type { RSSOptions } from "@astrojs/rss";
+import rss from "@astrojs/rss";
 import sanitizeHtml from "sanitize-html";
 import { markdownToHtml } from "satteri";
 

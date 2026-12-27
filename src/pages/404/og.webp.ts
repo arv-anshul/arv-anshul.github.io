@@ -1,8 +1,5 @@
-import {
-  getImageBufferFromMarkup,
-  getMarkupFromOgData,
-  type OgImageData,
-} from "@/lib/og";
+import type { OgImageData } from "@/lib/og";
+import { getImageBufferFromMarkup, getMarkupFromOgData } from "@/lib/og";
 
 const imageData: OgImageData = {
   description:
