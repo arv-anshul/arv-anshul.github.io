@@ -25,15 +25,17 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 6
     steps:
       - name: Checkout your repository using git
         uses: actions/checkout@v5
       - name: Install, build, and upload your site
-        uses: withastro/action@v5
+        uses: withastro/action@v6
 
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    timeout-minutes: 6
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
